@@ -1,0 +1,330 @@
+export default function App() {
+  return (
+    <div className="min-h-screen bg-[#F6F1EB] text-[#2E2E2E] font-sans overflow-hidden">
+      {/* NAVBAR */}
+      <nav className="flex items-center justify-between px-6 py-6 md:px-20">
+        <div className="flex items-center gap-3">
+          <div className="relative w-14 h-14 rounded-[1.7rem] bg-gradient-to-br from-[#2B1F1A] via-[#4A342C] to-[#7C8C6B] flex items-center justify-center shadow-2xl border border-[#B89B72]/30 overflow-hidden">
+            <div className="absolute w-16 h-16 bg-white/10 rounded-full blur-xl"></div>
+            <span className="text-[#F6F1EB] text-2xl font-semibold tracking-wide relative z-10">
+              A
+            </span>
+          </div>
+
+          <div>
+            <h1 className="text-3xl font-semibold tracking-[0.08em] text-[#2B1F1A]">
+              Aveniq
+            </h1>
+            <p className="text-[0.65rem] text-[#7A6B63] tracking-[0.35em] uppercase mt-1 font-medium">
+              Quiet Digital Protection
+            </p>
+          </div>
+        </div>
+
+        <button className="hidden md:block bg-[#2B1F1A] text-white px-6 py-3 rounded-2xl hover:opacity-90 transition">
+          Explore Kits
+        </button>
+      </nav>
+      {/* HERO */}
+      <section className="relative px-6 py-24 md:px-20 text-center">
+        <div className="absolute top-10 left-10 w-72 h-72 bg-[#E9DED3] rounded-full blur-3xl opacity-40"></div>
+        <div className="absolute bottom-0 right-0 w-96 h-96 bg-[#DDE5D4] rounded-full blur-3xl opacity-40"></div>
+        <div className="max-w-4xl mx-auto">
+          <div className="inline-block px-4 py-2 rounded-full bg-[#EDE6DE] text-sm tracking-wide mb-6 text-[#5A4A42]">
+            Luxury Cybersecurity for Modern Founders
+          </div>
+
+          <h1 className="text-5xl md:text-7xl font-semibold leading-tight text-[#2B1F1A]">
+            Protect Your Business <br />
+            In One Weekend.
+          </h1>
+
+          <p className="mt-8 text-lg md:text-xl text-[#5A4A42] max-w-2xl mx-auto leading-relaxed">
+            Simple cybersecurity systems for small business owners, Etsy sellers,
+            freelancers, coaches, and online founders — without the tech jargon.
+          </p>
+
+          <div className="mt-10 flex flex-col md:flex-row justify-center gap-4">
+            <button className="bg-[#7C8C6B] hover:opacity-90 transition px-8 py-4 rounded-2xl text-white text-lg shadow-lg">
+              Get Instant Access
+            </button>
+
+            <button className="border border-[#B89B72] px-8 py-4 rounded-2xl text-[#2B1F1A] text-lg hover:bg-[#EFE7DF] transition">
+              Explore The Kits
+            </button>
+          </div>
+
+          <div className="mt-12 text-sm text-[#7A6B63]">
+            Instant digital download • Beginner friendly • No subscriptions
+          </div>
+
+          <div className="mt-16 grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            <div className="bg-white/70 backdrop-blur rounded-3xl p-6 border border-[#E5DDD4] shadow-sm text-left">
+              <div className="w-12 h-12 rounded-2xl bg-[#EFE7DF] flex items-center justify-center text-2xl mb-4">
+                🔒
+              </div>
+              <h3 className="text-xl font-semibold text-[#2B1F1A]">
+                Calm Protection
+              </h3>
+              <p className="mt-3 text-[#5A4A42] leading-relaxed">
+                Security systems designed for modern online businesses without overwhelming tech jargon.
+              </p>
+            </div>
+
+            <div className="bg-white/70 backdrop-blur rounded-3xl p-6 border border-[#E5DDD4] shadow-sm text-left">
+              <div className="w-12 h-12 rounded-2xl bg-[#EFE7DF] flex items-center justify-center text-2xl mb-4">
+                ⚡
+              </div>
+              <h3 className="text-xl font-semibold text-[#2B1F1A]">
+                Instant Access
+              </h3>
+              <p className="mt-3 text-[#5A4A42] leading-relaxed">
+                Download immediately and start protecting your website, payments, and accounts tonight.
+              </p>
+            </div>
+
+            <div className="bg-white/70 backdrop-blur rounded-3xl p-6 border border-[#E5DDD4] shadow-sm text-left">
+              <div className="w-12 h-12 rounded-2xl bg-[#EFE7DF] flex items-center justify-center text-2xl mb-4">
+                🛡️
+              </div>
+              <h3 className="text-xl font-semibold text-[#2B1F1A]">
+                Built For Founders
+              </h3>
+              <p className="mt-3 text-[#5A4A42] leading-relaxed">
+                Created specifically for small business owners, freelancers, Etsy sellers, and creators.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PROBLEM */}
+      <section className="px-6 py-20 md:px-20 bg-[#F1EBE4]">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-4xl font-semibold text-[#2B1F1A] leading-tight">
+              Most Small Businesses Are Vulnerable Without Knowing It.
+            </h2>
+
+            <p className="mt-6 text-lg text-[#5A4A42] leading-relaxed">
+              Weak passwords, outdated plugins, fake emails, unsecured payments,
+              hacked Etsy shops, stolen customer information — most founders don’t
+              realise how exposed their online business really is.
+            </p>
+
+            <p className="mt-6 text-lg text-[#5A4A42] leading-relaxed">
+              Aveniq was built to simplify cybersecurity for overwhelmed online
+              business owners.
+            </p>
+          </div>
+
+          <div className="grid gap-4">
+            {[
+              'Website security made simple',
+              'No confusing tech jargon',
+              'Beginner-friendly systems',
+              'Built for modern founders',
+            ].map((item) => (
+              <div
+                key={item}
+                className="bg-white rounded-3xl p-6 shadow-sm border border-[#E5DDD4]"
+              >
+                <p className="text-lg text-[#2B1F1A]">✓ {item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PRICING */}
+      <section className="px-6 py-24 md:px-20">
+        <div className="max-w-6xl mx-auto text-center">
+          <h2 className="text-5xl font-semibold text-[#2B1F1A]">
+            Choose Your Protection Level
+          </h2>
+
+          <p className="mt-6 text-lg text-[#5A4A42] max-w-2xl mx-auto">
+            Calm, practical cybersecurity systems for modern online businesses.
+          </p>
+
+          <div className="grid md:grid-cols-3 gap-8 mt-16">
+            {/* QUICK LOCK */}
+            <div className="bg-white rounded-3xl p-8 border border-[#E7DED5] shadow-sm">
+              <div className="text-sm uppercase tracking-wider text-[#7C8C6B] mb-4">
+                Beginner
+              </div>
+
+              <h3 className="text-3xl font-semibold text-[#2B1F1A]">
+                Quick Lock
+              </h3>
+
+              <div className="text-5xl mt-6 font-bold text-[#2B1F1A]">
+                £9
+              </div>
+
+              <ul className="mt-8 space-y-4 text-left text-[#5A4A42]">
+                <li>✓ Basic security checklist</li>
+                <li>✓ Password protection guide</li>
+                <li>✓ Beginner website safety tips</li>
+                <li>✓ Instant digital access</li>
+              </ul>
+
+              <button className="mt-10 w-full bg-[#EFE7DF] py-4 rounded-2xl text-[#2B1F1A] hover:bg-[#E3D8CF] transition">
+                Start Here
+              </button>
+            </div>
+
+            {/* SECURITY KIT */}
+            <div className="bg-[#2B1F1A] rounded-3xl p-8 text-white shadow-xl scale-105">
+              <div className="text-sm uppercase tracking-wider text-[#D8C5AA] mb-4">
+                Most Popular
+              </div>
+
+              <h3 className="text-3xl font-semibold">
+                The Security Kit
+              </h3>
+
+              <div className="text-5xl mt-6 font-bold">£19</div>
+
+              <ul className="mt-8 space-y-4 text-left text-[#F2ECE5]">
+                <li>✓ Full cybersecurity system</li>
+                <li>✓ Website protection checklist</li>
+                <li>✓ Scam & phishing prevention</li>
+                <li>✓ Email & payment security</li>
+                <li>✓ Emergency response guide</li>
+              </ul>
+
+              <button className="mt-10 w-full bg-[#7C8C6B] py-4 rounded-2xl hover:opacity-90 transition">
+                Get Instant Access
+              </button>
+            </div>
+
+            {/* LOCKDOWN VAULT */}
+            <div className="bg-white rounded-3xl p-8 border border-[#E7DED5] shadow-sm">
+              <div className="text-sm uppercase tracking-wider text-[#B89B72] mb-4">
+                Premium
+              </div>
+
+              <h3 className="text-3xl font-semibold text-[#2B1F1A]">
+                Lockdown Vault
+              </h3>
+
+              <div className="text-5xl mt-6 font-bold text-[#2B1F1A]">
+                £39
+              </div>
+
+              <ul className="mt-8 space-y-4 text-left text-[#5A4A42]">
+                <li>✓ Everything in The Security Kit</li>
+                <li>✓ Templates & trackers</li>
+                <li>✓ Notion dashboard</li>
+                <li>✓ Bonus founder resources</li>
+                <li>✓ Future updates included</li>
+              </ul>
+
+              <button className="mt-10 w-full bg-[#EFE7DF] py-4 rounded-2xl text-[#2B1F1A] hover:bg-[#E3D8CF] transition">
+                Unlock The Vault
+              </button>
+            </div>
+          </div>
+
+          <div className="mt-10 text-[#7A6B63] text-sm">
+            Apple Pay • Google Pay • PayPal • Card Payments
+          </div>
+        </div>
+      </section>
+
+      {/* FOUNDER STORY */}
+      <section className="px-6 py-24 md:px-20 bg-[#F1EBE4]">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="text-sm uppercase tracking-wider text-[#7C8C6B] mb-4">
+            Founder Story
+          </div>
+
+          <h2 className="text-5xl font-semibold text-[#2B1F1A] leading-tight">
+            Built Quietly During Nap Times.
+          </h2>
+
+          <p className="mt-8 text-lg leading-relaxed text-[#5A4A42]">
+            Aveniq was created by a cybersecurity student and mother who wanted to
+            make online protection feel calm, modern, and understandable for small
+            business owners.
+          </p>
+
+          <p className="mt-6 text-lg leading-relaxed text-[#5A4A42]">
+            No complicated tech language. No expensive agencies. Just practical
+            systems that help protect the businesses people work so hard to build.
+          </p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="px-6 py-24 md:px-20">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-5xl text-center font-semibold text-[#2B1F1A]">
+            Frequently Asked Questions
+          </h2>
+
+          <div className="mt-16 space-y-6">
+            {[
+              {
+                q: 'Do I need technical knowledge?',
+                a: 'No. Everything is designed for beginners and explained simply.',
+              },
+              {
+                q: 'How do I access the products?',
+                a: 'You’ll receive instant digital access immediately after purchase.',
+              },
+              {
+                q: 'Who are these products for?',
+                a: 'Small business owners, Etsy sellers, freelancers, coaches, and online founders.',
+              },
+              {
+                q: 'Is this a subscription?',
+                a: 'No. These are one-time purchases.',
+              },
+            ].map((faq) => (
+              <div
+                key={faq.q}
+                className="bg-white rounded-3xl p-8 border border-[#E7DED5]"
+              >
+                <h3 className="text-2xl font-semibold text-[#2B1F1A]">
+                  {faq.q}
+                </h3>
+                <p className="mt-4 text-[#5A4A42] text-lg">{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="px-6 py-24 md:px-20 text-center bg-[#2B1F1A] text-white">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-5xl font-semibold leading-tight">
+            Your Business Is Worth Protecting.
+          </h2>
+
+          <p className="mt-8 text-xl text-[#F2ECE5] leading-relaxed">
+            Calm, practical cybersecurity systems built for modern online founders.
+          </p>
+
+          <button className="mt-10 bg-[#7C8C6B] px-10 py-5 rounded-2xl text-lg hover:opacity-90 transition shadow-lg">
+            Download Instantly
+          </button>
+
+          <div className="mt-12 text-sm text-[#D8C5AA]">
+            helloaveniq@gmail.com
+          </div>
+
+          <div className="mt-6 flex justify-center gap-6 text-[#F2ECE5] text-sm">
+            <span>@aveniq</span>
+            <span>Instagram</span>
+            <span>Pinterest</span>
+            <span>TikTok</span>
+            <span>Threads</span>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
